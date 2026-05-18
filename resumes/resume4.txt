@@ -1,0 +1,10 @@
+Name: Sneha Kulkarni
+
+Skills:
+React, JavaScript, HTML, CSS, Node.js
+
+Experience:
+1.5 years frontend development experience.
+
+Education:
+BCA

@@ -1,0 +1,10 @@
+Name: Vivek Reddy
+
+Skills:
+AWS, Docker, Kubernetes, Linux, Python
+
+Experience:
+4 years cloud engineering experience.
+
+Education:
+B.Tech Computer Engineering

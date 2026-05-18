@@ -1,0 +1,14 @@
+Job Role: Data Analyst
+
+Required Skills:
+Python
+SQL
+Excel
+Power BI
+Tableau
+
+Experience:
+2+ years
+
+Responsibilities:
+Analyze business data, create dashboards, generate reports, and support decision-making.

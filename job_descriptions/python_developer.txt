@@ -1,0 +1,14 @@
+Job Role: Python Developer
+
+Required Skills:
+Python
+Flask
+Django
+Git
+REST API
+
+Experience:
+2+ years
+
+Responsibilities:
+Develop backend APIs, optimize applications, and maintain server-side logic.

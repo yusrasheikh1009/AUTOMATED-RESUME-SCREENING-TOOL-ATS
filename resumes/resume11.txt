@@ -1,0 +1,10 @@
+Name: Arjun Singh
+
+Skills:
+Flask, Django, Python, REST API, Git
+
+Experience:
+2 years API development experience.
+
+Education:
+B.Tech Information Technology

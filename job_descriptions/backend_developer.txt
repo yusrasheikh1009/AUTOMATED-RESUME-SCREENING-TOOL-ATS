@@ -1,0 +1,14 @@
+Job Role: Backend Developer
+
+Required Skills:
+Java
+Spring Boot
+MySQL
+AWS
+Docker
+
+Experience:
+3+ years
+
+Responsibilities:
+Develop scalable backend systems and APIs.

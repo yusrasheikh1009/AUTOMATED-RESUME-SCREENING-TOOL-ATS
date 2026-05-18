@@ -1,0 +1,10 @@
+Name: Dev Chauhan
+
+Skills:
+React, TypeScript, HTML, CSS, Git
+
+Experience:
+1 year frontend internship experience.
+
+Education:
+BCA

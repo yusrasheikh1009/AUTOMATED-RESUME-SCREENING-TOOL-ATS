@@ -1,0 +1,10 @@
+Name: Rahul Sharma
+
+Skills:
+Python, SQL, Power BI, Excel, Machine Learning
+
+Experience:
+2 years experience in data analysis and dashboard development.
+
+Education:
+B.Tech Computer Science

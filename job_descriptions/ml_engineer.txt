@@ -1,0 +1,14 @@
+Job Role: Machine Learning Engineer
+
+Required Skills:
+Python
+TensorFlow
+Scikit-learn
+Machine Learning
+Deep Learning
+
+Experience:
+3+ years
+
+Responsibilities:
+Build ML models, train datasets, and deploy AI systems.

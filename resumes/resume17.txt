@@ -1,0 +1,10 @@
+Name: Aditya Rao
+
+Skills:
+Java, Spring, Hibernate, SQL, Git
+
+Experience:
+2 years Java development experience.
+
+Education:
+B.E Software Engineering

@@ -1,0 +1,10 @@
+Name: Karan Mehta
+
+Skills:
+TensorFlow, Python, Machine Learning, Deep Learning, SQL
+
+Experience:
+3 years AI model development experience.
+
+Education:
+M.Tech Artificial Intelligence

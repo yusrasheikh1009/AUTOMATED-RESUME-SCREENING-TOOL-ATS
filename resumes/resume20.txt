@@ -1,0 +1,10 @@
+Name: Simran Arora
+
+Skills:
+Node.js, Express.js, MongoDB, AWS, Docker
+
+Experience:
+3 years backend and cloud deployment experience.
+
+Education:
+B.Tech Information Technology

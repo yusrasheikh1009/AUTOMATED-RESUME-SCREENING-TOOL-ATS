@@ -1,0 +1,10 @@
+Name: Aman Gupta
+
+Skills:
+Python, Flask, Django, Git, Docker
+
+Experience:
+2 years experience in Python web development.
+
+Education:
+B.Tech Information Science

@@ -1,0 +1,10 @@
+Name: Nisha Khan
+
+Skills:
+Machine Learning, Python, Scikit-learn, Pandas, NumPy
+
+Experience:
+2 years machine learning experience.
+
+Education:
+B.Tech AI & ML

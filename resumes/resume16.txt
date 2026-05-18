@@ -1,0 +1,10 @@
+Name: Ritu Malhotra
+
+Skills:
+Python, SQL, Excel, Tableau, Data Cleaning
+
+Experience:
+1 year junior analyst experience.
+
+Education:
+B.Sc Statistics

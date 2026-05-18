@@ -1,0 +1,10 @@
+Name: Rohan Kapoor
+
+Skills:
+Python, Pandas, NumPy, SQL, Machine Learning
+
+Experience:
+1 year data science internship experience.
+
+Education:
+B.Tech Data Science

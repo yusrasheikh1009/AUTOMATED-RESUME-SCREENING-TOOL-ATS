@@ -1,0 +1,10 @@
+Name: Siddharth Jain
+
+Skills:
+React, Node.js, MongoDB, Express.js, Docker
+
+Experience:
+2 years full stack development experience.
+
+Education:
+BCA

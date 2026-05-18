@@ -1,0 +1,10 @@
+Name: Priya Verma
+
+Skills:
+Java, Spring Boot, MySQL, Git, AWS
+
+Experience:
+3 years backend development experience.
+
+Education:
+B.E Information Technology

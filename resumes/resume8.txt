@@ -1,0 +1,10 @@
+Name: Pooja Nair
+
+Skills:
+MongoDB, Express.js, React, Node.js, Git
+
+Experience:
+2 years MERN stack development.
+
+Education:
+B.Sc Computer Science

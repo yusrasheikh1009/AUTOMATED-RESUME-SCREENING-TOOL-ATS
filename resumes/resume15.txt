@@ -1,0 +1,10 @@
+Name: Yash Verma
+
+Skills:
+AWS, Azure, Linux, Docker, Kubernetes
+
+Experience:
+3 years DevOps experience.
+
+Education:
+B.Tech Cloud Computing

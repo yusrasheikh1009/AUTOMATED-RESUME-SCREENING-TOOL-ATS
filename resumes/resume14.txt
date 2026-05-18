@@ -1,0 +1,10 @@
+Name: Meera Joshi
+
+Skills:
+TensorFlow, Keras, Python, Deep Learning, NLP
+
+Experience:
+4 years AI research experience.
+
+Education:
+M.Tech Computer Science

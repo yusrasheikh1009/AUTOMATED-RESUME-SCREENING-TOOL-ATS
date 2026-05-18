@@ -1,0 +1,14 @@
+Job Role: Frontend Developer
+
+Required Skills:
+React
+JavaScript
+HTML
+CSS
+Git
+
+Experience:
+1+ years
+
+Responsibilities:
+Build responsive user interfaces and improve user experience.
